@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-100: hsl(46, 15%, 83%);
+  --color-200: hsl(82, 20%, 62%);
+  --color-300: hsl(119, 19%, 42%);
+  --color-400: hsl(131, 22%, 29%);
+  --color-500: hsl(150, 20%, 25%);
+}
+:root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

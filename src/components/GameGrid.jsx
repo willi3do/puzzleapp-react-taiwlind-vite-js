@@ -86,7 +86,7 @@ export default function GameGrid() {
   );
 
   return (
-    <div className="min-h-screen min-w-screen flex flex-col ">
+    <div className="min-h-screen min-w-screen w-[50%] h-[50%] flex flex-col justify-center place-items-center">
       {/* Header - placeholder for a future header element */}
 
       <main className="flex-1 flex items-center justify-center p-4">
